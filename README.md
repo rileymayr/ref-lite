@@ -60,8 +60,9 @@ You can keep a library on a shared work drive or network folder so your whole te
 ### Organize & Find Papers
 - **Collections:** Use the left sidebar to group papers by project, topic, or class.
 - **Tags:** Add tags in the right-hand panel so you can quickly filter related papers later.
-- **Smart Views:** Click **Unread**, **Starred**, **Missing PDF**, **Incomplete Metadata**, or **Duplicates** to stay on top of your reading list.
-- **Search:** Type any word from a title, author, tag, note, or attached PDF in the search bar at the top.
+- **Smart Views:** Click **For Me**, **Unread**, **Reading**, **Starred**, **Missing PDF**, **Needs PDF**, **Incomplete Metadata**, or **Duplicates** to stay on top of your reading list.
+- **Drag-and-Drop & Saved Searches:** Drag one or more selected rows directly onto a Collection, **Starred**, or **Reading** in the sidebar. Save active filters as **Personal** or **Shared** searches, and add optional 1-line descriptions to collections.
+- **Search:** Type any word from a title, author, tag, note, or attached PDF in the search bar at the top. Tags are automatically normalized to lowercase hyphenated form (e.g., `machine-learning`).
 
 ---
 
@@ -81,9 +82,11 @@ You can send selected references directly into Microsoft Word's built-in **Manag
 ## Helpful Extras
 
 - **Color Themes:** Click the profile icon in the top-right corner to switch between light and dark color schemes.
-- **Quick Menu (`Ctrl+K`):** Press `Ctrl+K` anytime to search all actions (add papers, switch libraries, export, or change themes).
-- **Copy Citations (`Ctrl+Shift+C`):** Select one or more papers and press `Ctrl+Shift+C` to copy citations to your clipboard.
-- **PDF Reading & Notes:** Click a paper and open the **PDF** tab to read it right inside Ref-lite, or open the **Notes** tab to jot down reading notes.
+- **Quick Menu (`Ctrl+K`) & Paper Links:** Press `Ctrl+K` anytime to search all actions or type `ref:<citekey>` to jump straight to a paper. Click **Copy Link** on any reference to share a `ref:<citekey>` link (or open `index.html#ref=<citekey>`).
+- **Keyboard Triage (`?`):** Select a row and press `s` (star), `r` (cycle Unread → Reading → Read), `Space` (check), or `?` for the full shortcut cheat sheet.
+- **Copy Citations (`Ctrl+Shift+C`):** Select one or more papers and press `Ctrl+Shift+C` to copy citations, or use the **In-Text** button in **Details** for inline APA/Chicago/MLA/IEEE/Vancouver citations.
+- **PDF Reading, Notes & Reading Lists:** Open **Notes** to insert templates, toggle **Edit / Preview**, pull **PDF Markup Pins** into notes, or switch between **Shared Lab Summary** and **My Note**. Export clean Markdown or printable HTML reading lists from **Export → Share Bundle**.
+- **Shared Lab Collaboration:** Each teammate's reading status, stars, endorsements (`👍`), comments (with `@mentions` and **Recommend to**), and personal notes are saved in separate conflict-free files on shared folders. Check **What's New** for recent lab activity, resolve concurrent metadata edits side by side, restore deleted papers from **Hub → Trash**, and configure canonical tags and lab health rules in **Hub** / **Health Check**.
 
 ---
 
